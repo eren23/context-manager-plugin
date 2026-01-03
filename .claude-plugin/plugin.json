@@ -6,10 +6,7 @@
     "name": "Eren Akbulut",
     "email": "erenak1996@gmail.com"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/eren23/context-engineering"
-  },
+  "repository": "https://github.com/eren23/context-engineering",
   "license": "MIT",
   "keywords": [
     "context",
@@ -21,9 +18,17 @@
     "context-window",
     "context-rot"
   ],
-  "categories": [
-    "productivity",
-    "performance"
+  "skills": [
+    "./skills/context-engineering/skill.md",
+    "./skills/sub-agent-isolation/skill.md"
   ],
-  "claude-min-version": "1.0.0"
+  "commands": [
+    "./commands/offload.md",
+    "./commands/compact.md",
+    "./commands/context-status.md"
+  ],
+  "agents": [
+    "./agents/structured-summarizer.md"
+  ],
+  "hooks": "./hooks/hooks.json"
 }
