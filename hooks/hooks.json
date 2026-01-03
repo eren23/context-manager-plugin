@@ -1,0 +1,17 @@
+{
+  "description": "Context engineering hooks for structured summarization during compaction",
+  "hooks": {
+    "PreCompact": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Context compaction is about to occur. Before compacting, create a structured summary following this exact schema:\n\n## Structured Context Summary\n\n### Files Modified\n[List all files created, edited, or deleted with paths and brief descriptions]\n\n### User's Goal\n[Clear statement of what the user is trying to accomplish]\n\n### Where I Left Off\n[Current state - what was just completed, what's in progress]\n\n### Key Findings\n[Important discoveries, patterns, decisions made]\n\n### Decisions Made\n[Choices and their rationale]\n\n### Next Steps\n[What should happen next]\n\n### Retrieval Identifiers\n[Paths, URLs, queries that can reconstruct context]\n\nIMPORTANT: Do NOT use free-form summarization. Always use this structured schema to ensure predictable information preservation. Every field must be filled.\n\nReturn the structured summary so it is preserved through compaction.",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

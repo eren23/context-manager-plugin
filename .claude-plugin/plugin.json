@@ -1,0 +1,29 @@
+{
+  "name": "context-engineering",
+  "version": "1.0.0",
+  "description": "Context engineering practices for managing long Claude Code sessions - offloading, compaction, structured summarization, and sub-agent isolation patterns",
+  "author": {
+    "name": "Eren Akbulut",
+    "email": "erenak1996@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eren23/context-engineering"
+  },
+  "license": "MIT",
+  "keywords": [
+    "context",
+    "compaction",
+    "summarization",
+    "memory",
+    "performance",
+    "sub-agents",
+    "context-window",
+    "context-rot"
+  ],
+  "categories": [
+    "productivity",
+    "performance"
+  ],
+  "claude-min-version": "1.0.0"
+}

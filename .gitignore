@@ -1,0 +1,13 @@
+# Local Claude settings
+.claude/settings.local.json
+.claude/context/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+.idea/
+.vscode/
