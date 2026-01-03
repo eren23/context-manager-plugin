@@ -2,7 +2,7 @@
 
 A Claude Code plugin implementing context engineering best practices for managing long coding sessions effectively.
 
-Based on principles from the LangChain × Manis webinar on production AI agent systems.
+Based on principles from the LangChain × Manus webinar on production AI agent systems.
 
 ## The Problem
 
@@ -60,40 +60,40 @@ claude --plugin-dir /path/to/context-engineering
 
 ### Skills (Auto-Activated)
 
-| Skill | Triggers On | Purpose |
-|-------|-------------|---------|
+| Skill                   | Triggers On                                       | Purpose                                         |
+| ----------------------- | ------------------------------------------------- | ----------------------------------------------- |
 | `context-engineering` | "context management", "pre-rot", "context window" | Core principles, thresholds, decision framework |
-| `sub-agent-isolation` | "sub-agent", "agent isolation", "parallel agents" | Communication patterns, output schemas |
+| `sub-agent-isolation` | "sub-agent", "agent isolation", "parallel agents" | Communication patterns, output schemas          |
 
 ### Commands
 
-| Command | Usage | Purpose |
-|---------|-------|---------|
-| `/offload` | `/offload "research findings"` | Save context to JSONL file for later retrieval |
-| `/compact` | `/compact` | Trigger structured compaction on demand |
-| `/context-status` | `/context-status` | Show context health and recommendations |
+| Command             | Usage                            | Purpose                                        |
+| ------------------- | -------------------------------- | ---------------------------------------------- |
+| `/offload`        | `/offload "research findings"` | Save context to JSONL file for later retrieval |
+| `/compact`        | `/compact`                     | Trigger structured compaction on demand        |
+| `/context-status` | `/context-status`              | Show context health and recommendations        |
 
 ### Agents
 
-| Agent | Purpose |
-|-------|---------|
+| Agent                     | Purpose                                          |
+| ------------------------- | ------------------------------------------------ |
 | `structured-summarizer` | Apply schema-based summarization (not free-form) |
 
 ### Hooks
 
-| Hook | Event | Purpose |
-|------|-------|---------|
+| Hook       | Event             | Purpose                                        |
+| ---------- | ----------------- | ---------------------------------------------- |
 | PreCompact | Before compaction | Ensure structured summarization schema is used |
 
 ## Key Concepts
 
 ### Context Thresholds
 
-| Threshold | Value | Action |
-|-----------|-------|--------|
-| Hard limit | Model maximum | Cannot exceed |
-| Pre-rot | 128K-200K tokens | Quality begins degrading |
-| Trigger | 70% of pre-rot | Activate reduction |
+| Threshold  | Value            | Action                   |
+| ---------- | ---------------- | ------------------------ |
+| Hard limit | Model maximum    | Cannot exceed            |
+| Pre-rot    | 128K-200K tokens | Quality begins degrading |
+| Trigger    | 70% of pre-rot   | Activate reduction       |
 
 ### Reduction Order
 
@@ -178,6 +178,7 @@ Offloaded context is stored in JSONL format:
 ```
 
 Each line is a JSON object with:
+
 - `id` - Unique identifier for retrieval
 - `timestamp` - When offloaded
 - `description` - What was saved
